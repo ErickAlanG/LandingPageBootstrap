@@ -1,0 +1,45 @@
+#banner{
+    box-sizing: border-box;
+    height: 200px;
+    width: 90%;
+    margin-left: 5%;  
+    border-radius: 40px; 
+}
+#encabezado{
+    margin: auto;
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 60px;
+    color: gray;
+}
+#encabezado:hover{
+    color: deeppink;
+}
+
+
+button:hover{
+    color: deeppink;
+}
+.footer{
+    text-align: center;
+    font-size: 12px;
+    
+}
+h2{
+    text-align: center;
+}
+
+a:hover{
+    color: deeppink;
+}
+
+body{
+    background-color: gainsboro;
+}
+#intro{
+    text-align: center;
+}
+.card-group{
+    padding: 20px;
+    border-radius: 20px;
+}
